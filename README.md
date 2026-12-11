@@ -230,14 +230,15 @@ skills/                           the thirteen studio-* skills
 scripts/                          hooks.json, lint_caption.py, beat_sheet.py
 tools/elevenlabs/                 optional voiceover script (ElevenLabs)
 tools/gemini-tts/ tools/voiceover/  per-brand voice: Gemini or OpenRouter TTS, one take, loudness
-tools/openrouter/                 spend monitor for the TTS key
+tools/openrouter/                 usage.mjs (spend monitor) and image.mjs (one AI picture with its real cost, per-job budget)
+tools/vox-local/                  render + mix templates for a Vox-style paper-sticker reel made locally (see docs/vox-style-local.md)
 tools/rastnus/                    optional Kurdish Sorani corrector step (local model)
 tools/styleboard/                 A/B/C sample board for studio-brief
 tools/experiments/                report for the 10 x 5 test
 tools/retention/                  lint.mjs (script) and gate.mjs (script, plan, render)
 tools/render-check/               check.mjs: automatic review of a finished render
 templates/video/starter-story/    neutral Remotion template
-docs/                             lessons.md, lemo-brand-styles.md, images used by this README
+docs/                             lessons.md, lemo-brand-styles.md, vox-style-local.md, images used by this README
 posts/ plans/ research/ videos/   your working output (git-ignored)
 ```
 
