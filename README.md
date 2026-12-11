@@ -90,6 +90,7 @@ The `starter-story` template (neutral, no brand) is the one you get in the repo.
 
 ## What's new
 
+- **studio-carousel skill**: swipe posts built like a short story (hook cover, why, steps, recap, one ask) and rendered from a single JSON file; used for the Diyar carousels.
 - **Vox-style local mode**: one-shot paper-sticker reels with a travelling camera, still stickers, grain, sound design and a loudness-safe mix. Recipe in `docs/vox-style-local.md`.
 - **Picture tool with a real price tag**: `tools/openrouter/image.mjs` makes one AI picture, prints its true cost and refuses to start past a per-job budget (use `--ref` to keep a whole set in one style).
 - **Kurdish text that renders right**: the recipe documents the Pillow + Raqm path (`direction='rtl'`, real font file) and what breaks (empty boxes, mirrored words) so Sorani headlines do not need an editor.
@@ -134,6 +135,7 @@ Nothing is ever posted without your explicit yes on the exact preview.
 | `studio-transcribe` | Transcribes and cuts your own recordings (optional) |
 | `studio-voiceover` | Script to speech in each brand's own voice: Gemini TTS (free tier) or OpenRouter (paid), one take per video, loudness normalized; ElevenLabs optional |
 | `studio-experiments` | The 10 ideas x 5 variants test: control plus hook, production, voiceover and whole-concept variants, with a strict win rule |
+| `studio-carousel` | Instagram carousels, 1080x1350, right to left: cover, one idea per slide, recap, save-it ending. `tools/carousel/build.py` renders slides from one JSON file with headless Chrome |
 | `studio-publish` | Manual, assisted or scheduled publishing with an approval gate |
 
 Two read-only judges live in `.claude/agents/` (see [Phase agents](#phase-agents)).
@@ -254,12 +256,13 @@ Fonts, logos, product photos and sound effects are not included. Add your own un
 
 ```text
 brands/_example/                  copy this to start a brand
-skills/                           the thirteen studio-* skills
+skills/                           the fourteen studio-* skills
 .claude/agents/                   retention-checker and reel-reviewer (read-only judges)
 scripts/                          hooks.json, lint_caption.py, beat_sheet.py
 tools/elevenlabs/                 optional voiceover script (ElevenLabs)
 tools/gemini-tts/ tools/voiceover/  per-brand voice: Gemini or OpenRouter TTS, one take, loudness
 tools/openrouter/                 usage.mjs (spend monitor) and image.mjs (one AI picture with its real cost, per-job budget)
+tools/carousel/                   build.py: JSON copy to 1080x1350 carousel slides (headless Chrome)
 tools/vox-local/                  render + mix templates for a Vox-style paper-sticker reel made locally (see docs/vox-style-local.md)
 tools/rastnus/                    optional Kurdish Sorani corrector step (local model)
 tools/styleboard/                 A/B/C sample board for studio-brief
