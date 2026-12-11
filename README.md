@@ -34,7 +34,7 @@ It is a folder of **Claude Code skills plus small scripts**, with one folder per
 
 ## See it
 
-Real reels made and posted with this toolkit, 9:16, Kurdish Sorani, right to left. Both are the latest results at the time of writing.
+Real reels made and posted with this toolkit, 9:16, Kurdish Sorani, right to left. These are the latest results at the time of writing.
 
 <table>
 <tr>
@@ -61,11 +61,40 @@ Real reels made and posted with this toolkit, 9:16, Kurdish Sorani, right to lef
 
 Each one follows the same shape: **hook** in the first two seconds, a short **story**, one **call to action**. The GIFs show the first 12 seconds.
 
+### New: a Vox-style reel made fully local
+
+One continuous shot, no cuts: paper stickers sit still on a big paper background and the camera travels over it from sticker to sticker, arriving as the voice starts each beat. Only the sticker pictures are AI made (about $0.45 for the whole reel); cutouts, motion, Kurdish text, sound and the final mix run on your machine.
+
+<table>
+<tr>
+<td width="34%" align="center" valign="top">
+<img src="docs/assets/see-vox.gif" alt="Vox-style one-shot reel: stickers on paper, camera travels from one to the next" width="240" /><br/>
+<sub>Ayoub · behind the reel (first 12 s)</sub>
+</td>
+<td align="center" valign="top">
+<img src="docs/assets/see-vox-1.jpg" alt="Vox reel: hook" width="30%" /> <img src="docs/assets/see-vox-2.jpg" alt="Vox reel: step" width="30%" /> <img src="docs/assets/see-vox-3.jpg" alt="Vox reel: call to action" width="30%" /><br/>
+<sub>hook · step · call to action (comment a word, get the link)</sub>
+</td>
+</tr>
+</table>
+
+The recipe, the render and mix templates and the picture tool are in [docs/vox-style-local.md](docs/vox-style-local.md), [tools/vox-local/](tools/vox-local/) and [tools/openrouter/image.mjs](tools/openrouter/image.mjs).
+
 The `starter-story` template (neutral, no brand) is the one you get in the repo. Change the text, colours and brand name in one file (`src/brand.ts`) and render.
 
 <p align="center">
   <img src="docs/assets/demo.gif" alt="Starter story template: hook, chat, button, end card" width="200" />
 </p>
+
+---
+
+## What's new
+
+- **Vox-style local mode**: one-shot paper-sticker reels with a travelling camera, still stickers, grain, sound design and a loudness-safe mix. Recipe in `docs/vox-style-local.md`.
+- **Picture tool with a real price tag**: `tools/openrouter/image.mjs` makes one AI picture, prints its true cost and refuses to start past a per-job budget (use `--ref` to keep a whole set in one style).
+- **Kurdish text that renders right**: the recipe documents the Pillow + Raqm path (`direction='rtl'`, real font file) and what breaks (empty boxes, mirrored words) so Sorani headlines do not need an editor.
+- **Comment-keyword call to action**: ask viewers to comment one word instead of putting a link in the video.
+- **Retention lesson**: a long static opening shot kills the first seconds; the gates now sit next to a recipe that moves something every two to three seconds.
 
 ---
 
